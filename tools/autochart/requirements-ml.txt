@@ -1,5 +1,5 @@
 # PulseForge AutoChart neural backend (project-local Python 3.11)
-setuptools==80.9.0
+setuptools==84.1.0
 numpy==1.26.4
 soundfile>=0.12,<0.14
 librosa>=0.10,<0.12
